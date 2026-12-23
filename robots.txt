@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://skwang412-svg.github.io/kpopandgifts/sitemap.xml
